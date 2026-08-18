@@ -39,10 +39,7 @@ alias subl="/Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl"
 
 # >>> pnpm >>>
 export PNPM_HOME="/Users/songzhou/Library/pnpm"
-case ":$PATH:" in
-  *":$PNPM_HOME:"*) ;;
-  *) export PATH="$PNPM_HOME:$PATH" ;;
-esac
+export PATH="$PNPM_HOME:$PNPM_HOME/bin:$PATH"
 # <<< pnpm <<<
 
 # >>> yarn >>>
@@ -62,7 +59,7 @@ export PATH="$HOME/.npm-global/bin:$PATH"
 # <<< npm-global <<<
 
 # >>> sharetalk build tools >>>
-export PATH="/Users/songzhou/Developer/yofoto_ai/build:$PATH"
+export PATH="/Users/songzhou/Developer/yofoto_ai/scripts:$PATH"
 # <<< sharetalk build tools <<<
 
 # >>> bun >>>
@@ -80,10 +77,30 @@ autoload -Uz compinit && compinit -C
 # >>> claude code >>>
 export CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
 export CLAUDE_CODE_NO_FLICKER=1
+# kiro
 export ANTHROPIC_BASE_URL="http://127.0.0.1:5678"
 export ANTHROPIC_AUTH_TOKEN=sk-150cece25d6444cdb316c1e90281e9fb
 export ANTHROPIC_DEFAULT_OPUS_MODEL='claude-opus-5'
 export ANTHROPIC_DEFAULT_SONNET_MODEL='claude-sonnet-5'
 export ANTHROPIC_DEFAULT_HAIKU_MODEL='claude-haiku-4.5'
-#export CLAUDE_CODE_MAX_CONTEXT_TOKENS=500000 #grok
+
+
+# grok
+export CLAUDE_CODE_MAX_CONTEXT_TOKENS=200000
+export ANTHROPIC_BASE_URL="http://127.0.0.1:8317"
+export ANTHROPIC_AUTH_TOKEN=cli-key
+export ANTHROPIC_DEFAULT_OPUS_MODEL='grok-4.6'
+export ANTHROPIC_DEFAULT_SONNET_MODEL='grok-4.5'
+export ANTHROPIC_DEFAULT_HAIKU_MODEL='grok-4.5'
+
+# agy
+#export CLAUDE_CODE_MAX_CONTEXT_TOKENS=1000000
+#export ANTHROPIC_BASE_URL="http://127.0.0.1:8317"
+#export ANTHROPIC_AUTH_TOKEN=cli-key
+#export ANTHROPIC_DEFAULT_OPUS_MODEL='gemini-3.7-flash-high'
+#export ANTHROPIC_DEFAULT_SONNET_MODEL='gemini-3.7-flash-high'
+#export ANTHROPIC_DEFAULT_HAIKU_MODEL='gemini-3.6-flash-high'
+
 # <<< claude code <<<
+#
+
