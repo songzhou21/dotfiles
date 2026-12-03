@@ -29,12 +29,9 @@ PATH="$HOME/.local/bin/:$PATH"
 
 source $(brew --prefix)/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 
-#export https_proxy=http://127.0.0.1:7893 http_proxy=http://127.0.0.1:7893 all_proxy=socks5://127.0.0.1:7893
 
 export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$PATH"
 
-# Amp CLI
-export PATH="/Users/songzhou/.amp/bin:$PATH"
 export PATH="$HOME/.npm-global/bin:$PATH"
 
 export XDG_CONFIG_HOME="$HOME/.config"
@@ -62,6 +59,4 @@ export ANTHROPIC_AUTH_TOKEN=cli-key
 export ANTHROPIC_DEFAULT_OPUS_MODEL='grok-4.5'
 export ANTHROPIC_DEFAULT_SONNET_MODEL='grok-4.5'
 export ANTHROPIC_DEFAULT_HAIKU_MODEL='grok-4.5(low)'
-
-export https_proxy=http://127.0.0.1:7893 http_proxy=http://127.0.0.1:7893 all_proxy=socks5://127.0.0.1:7893
 
