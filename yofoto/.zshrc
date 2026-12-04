@@ -70,30 +70,3 @@ autoload -Uz compinit && compinit -C
 export CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
 export CLAUDE_CODE_NO_FLICKER=1
 
-
-claude-c() {
-  CLAUDE_CODE_MAX_CONTEXT_TOKENS=200000 \
-  ANTHROPIC_BASE_URL="http://127.0.0.1:8317"
-  ANTHROPIC_AUTH_TOKEN=cli-key
-  ANTHROPIC_DEFAULT_OPUS_MODEL='claude-opus-4-6-thinking' \
-  ANTHROPIC_DEFAULT_SONNET_MODEL='claude-sonnet-4-6' \
-  ANTHROPIC_DEFAULT_HAIKU_MODEL='claude-sonnet-4-6' \
-  command claude "$@"
-}
-
-export CLAUDE_CODE_MAX_CONTEXT_TOKENS=1000000
-export ANTHROPIC_BASE_URL="http://127.0.0.1:8317"
-export ANTHROPIC_AUTH_TOKEN=cli-key
-export ANTHROPIC_DEFAULT_OPUS_MODEL='gemini-3.8-flash-high' \
-export ANTHROPIC_DEFAULT_SONNET_MODEL='gemini-3.8-flash-high' \
-export ANTHROPIC_DEFAULT_HAIKU_MODEL='gemini-3-flash' \
-
-# kiro
-#export ANTHROPIC_BASE_URL="http://127.0.0.1:5678"
-#export ANTHROPIC_AUTH_TOKEN=sk-de84f1247710446cbf376cf98c01dd4b
-#export ANTHROPIC_DEFAULT_OPUS_MODEL='claude-opus-5'
-#export ANTHROPIC_DEFAULT_SONNET_MODEL='claude-sonnet-5'
-#export ANTHROPIC_DEFAULT_HAIKU_MODEL='claude-haiku-4.5'
-
-# <<< claude code <<<
-#
